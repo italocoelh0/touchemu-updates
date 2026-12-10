@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Política de Privacidade — dofus-bot</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+           max-width: 760px; margin: 40px auto; padding: 0 20px; line-height: 1.6; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.2rem; margin-top: 2rem; }
+    code { background: #8882; padding: 2px 6px; border-radius: 4px; }
+    footer { margin-top: 3rem; font-size: .9rem; opacity: .75; }
+    .en { margin-top: 3rem; border-top: 1px solid #8884; padding-top: 1rem; opacity: .9; }
+  </style>
+</head>
+<body>
+  <h1>Política de Privacidade — dofus-bot</h1>
+  <p><strong>Última atualização:</strong> 10 de dezembro de 2026.</p>
+
+  <p>O <strong>dofus-bot</strong> é um aplicativo local (desktop) que automatiza o jogo Dofus Touch.
+  Para funcionar com contas registradas, ele solicita acesso <strong>de leitura</strong> ao Gmail
+  através do escopo <code>https://www.googleapis.com/auth/gmail.readonly</code>.</p>
+
+  <h2>O que o acesso faz</h2>
+  <ul>
+    <li>Lê <strong>apenas</strong> o e-mail de código de verificação enviado pela Ankama
+        (<code>noreply@ankama.com</code>) para a caixa autorizada.</li>
+    <li>Extrai o código de segurança e o preenche automaticamente no cliente do jogo.</li>
+  </ul>
+
+  <h2>O que o acesso NÃO faz</h2>
+  <ul>
+    <li>Não lê, armazena, envia ou compartilha outros e-mails.</li>
+    <li>Não envia mensagens, não apaga mensagens e não altera a caixa de entrada.</li>
+    <li>Não transmite dados do Gmail para servidores externos — todo o processamento
+        acontece no computador do usuário.</li>
+    <li>Não solicita escopos de envio (<code>gmail.send</code>) nem acesso completo
+        (<code>gmail.modify</code>).</li>
+  </ul>
+
+  <h2>Retenção de dados</h2>
+  <p>Nenhum conteúdo de e-mail é retido. O código de verificação é usado no momento e
+  descartado. As credenciais OAuth ficam apenas no arquivo local do aplicativo, com
+  permissão restrita no sistema operacional.</p>
+
+  <h2>Contato</h2>
+  <p>Dúvidas sobre este consentimento ou sobre o tratamento de dados:
+  <strong>acontadoemu@gmail.com</strong>.</p>
+
+  <div class="en">
+    <h2>English summary</h2>
+    <p><strong>dofus-bot</strong> requests <code>gmail.readonly</code> solely to read the
+    Ankama verification-code email and fill the code into the game client. No other
+    emails are read, stored, transmitted or shared. All processing happens locally on
+    the user's machine. Contact: <strong>acontadoemu@gmail.com</strong>.</p>
+  </div>
+
+  <footer>dofus-bot · política de privacidade</footer>
+</body>
+</html>
