@@ -1,11 +1,11 @@
 {
-  "version": "4.1.20",
-  "build": 139,
+  "version": "4.1.21",
+  "build": 140,
   "channel": "main",
-  "publishedAt": "2026-12-11T21:26:14.642Z",
+  "publishedAt": "2026-12-11T21:33:26.873Z",
   "artifact": "DofusTouch-Emu.exe",
-  "sha256": "71ac4a8cec7187ee87f41021fe16ae47e0190655ce0235d4002190aa6abc686d",
-  "size": 96394332,
-  "releaseUrl": "https://github.com/italocoelh0/touchemu-updates/releases/tag/v4.1.20",
-  "downloadUrl": "https://github.com/italocoelh0/touchemu-updates/releases/download/v4.1.20/DofusTouch-Emu.exe"
+  "sha256": "f376f86004a51104a390095ae1d67b59d5d1ba7eece4b75cdf2c0839fea2d434",
+  "size": 96395472,
+  "releaseUrl": "https://github.com/italocoelh0/touchemu-updates/releases/tag/v4.1.21",
+  "downloadUrl": "https://github.com/italocoelh0/touchemu-updates/releases/download/v4.1.21/DofusTouch-Emu.exe"
 }
